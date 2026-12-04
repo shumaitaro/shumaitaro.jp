@@ -197,6 +197,24 @@ section{padding:72px 0}
 .disclaimer{font-size:12.5px;color:var(--muted);margin-top:14px}
 
 </style>
+
+<style>
+  #availability .av-wrap{max-width:720px;margin:0 auto}
+  #availability .av-updated{color:var(--muted);font-size:12px;margin:4px 0 18px}
+  .av-day{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;background:var(--card)}
+  .av-day.av-today{outline:2px solid var(--red);outline-offset:-2px}
+  .av-day.av-closed{background:var(--gold-soft)}
+  .av-day-head{font-weight:700;font-size:15px;margin-bottom:8px}
+  .av-today-tag{background:var(--red);color:#fff;font-size:10px;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+  .av-closed-line{color:var(--muted);font-size:13px;font-weight:700}
+  .av-chips{display:flex;flex-wrap:wrap;gap:8px}
+  .av-chip{border:1px solid var(--line);border-radius:10px;padding:6px 0 4px;width:62px;text-align:center}
+  .av-chip-time{font-size:11px;color:var(--muted)}
+  .av-mark{font-size:17px;font-weight:700;line-height:1.4}
+  .av-ok{color:#15803d}.av-few{color:#d97706}.av-full{color:var(--red)}
+  .av-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 6px;font-size:13px}
+  .av-note{color:var(--muted);font-size:13px;line-height:1.9;background:var(--red-soft);border-radius:12px;padding:14px 16px;margin-top:18px}
+</style>
 </head>
 <body>
 
@@ -212,6 +230,7 @@ section{padding:72px 0}
     <nav class="main" id="mainNav" aria-label="メインナビゲーション">
       <a href="#concept">こだわり</a>
       <a href="#course">コース</a>
+      <a href="#availability">空き状況</a>
       <a href="#grand-menu">メニュー</a>
       <a href="#shop">店舗情報</a>
       <a href="#recruit">求人</a>
@@ -238,6 +257,7 @@ section{padding:72px 0}
               <a class="btn btn-red" href="tel:0663417061">☎ 電話で予約する</a>
               <a class="btn btn-white" href="#course">コースを見る</a>
               <a class="btn btn-outline" href="#grand-menu">グランドメニュー</a>
+              <a class="btn btn-outline" href="#availability">空き状況を見る</a>
             </div>
             <div class="hero-meta"><span>西梅田駅 徒歩2分</span><span>全65席・3F個室あり</span><span>宴会最大34名様</span></div>
           </div>
@@ -355,6 +375,42 @@ section{padding:72px 0}
   </section>
 
   <!-- GRAND MENU -->
+  
+  <section id="availability" class="bg-soft">
+    <div class="av-wrap">
+      <div class="sec-head">
+        <div class="eyebrow">AVAILABILITY — 空き状況</div>
+        <h2>空き状況の目安</h2>
+      </div>
+      <p>夜のご予約の空き状況です（ランチはご予約を承っていません）。ご希望の日の、空いている時間を見てお電話ください。</p>
+      <p class="av-updated">最終更新：2026年12月4日 15:04 時点の予約状況</p>
+        <div class="av-day av-today"><div class="av-day-head">12/4（金）<span class="av-today-tag">本日</span></div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-full">×</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-full">×</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/5（土）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day av-closed"><div class="av-day-head">12/6（日）</div><div class="av-closed-line">店休日</div></div>
+        <div class="av-day"><div class="av-day-head">12/7（月）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/8（火）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/9（水）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/10（木）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/11（金）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-full">×</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-full">×</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-full">×</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/12（土）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day av-closed"><div class="av-day-head">12/13（日）</div><div class="av-closed-line">店休日</div></div>
+        <div class="av-day"><div class="av-day-head">12/14（月）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/15（火）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/16（水）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+        <div class="av-day"><div class="av-day-head">12/17（木）</div><div class="av-chips"><div class="av-chip"><div class="av-chip-time">17:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">18:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">19:00</div><div class="av-mark av-few">△</div></div><div class="av-chip"><div class="av-chip-time">20:00</div><div class="av-mark av-ok">○</div></div><div class="av-chip"><div class="av-chip-time">21:00</div><div class="av-mark av-ok">○</div></div></div></div>
+      <div class="av-legend">
+        <span><span class="av-mark av-ok">○</span> 空きあり</span>
+        <span><span class="av-mark av-few">△</span> 残りわずか</span>
+        <span><span class="av-mark av-full">×</span> 満席</span>
+      </div>
+      <div class="av-note">
+        ※ 時間は「その時間から入れるか」の目安です（席は2時間制）。<br>
+        ※ 人数によってはご案内できない場合があります。大人数・貸切はお電話でご相談ください。<br>
+        ※ 土曜のランチは、15名様以上のコースのみご予約を承ります。飲み放題はご相談できます。
+      </div>
+      <p style="margin-top:16px;text-align:center"><a class="btn btn-red" href="tel:0663417061">電話で予約する 06-6341-7061</a></p>
+    </div>
+  </section>
   <section id="grand-menu">
     <div class="wrap">
       <div class="section-head">
