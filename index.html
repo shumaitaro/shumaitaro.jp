@@ -321,7 +321,7 @@ section{padding:72px 0}
             <h1>大阪の皆様に愛されてきた、<br>本格中華の味をそのままに。</h1>
             <p>店内でひとつひとつ手作りする「桜橋焼賣」をはじめ、グリーン炒飯、胡麻そばの3大名物。ランチにも、仕事帰りの一杯にも、宴会にも使える西梅田の老舗です。</p>
             <div class="hero-cta">
-              <a class="btn btn-red" href="tel:0663417061">☎ 電話で予約する</a>
+              <a class="btn btn-red" href="tel:0663417061" data-reserve>☎ 電話で予約する</a>
               <a class="btn btn-white" href="#course">コースを見る</a>
               <a class="btn btn-outline" href="#grand-menu">グランドメニュー</a>
               <a class="btn btn-outline" href="#availability">空き状況を見る</a>
@@ -525,7 +525,7 @@ section{padding:72px 0}
         ※ 土曜のランチは、15名様以上のコースのみご予約を承ります。飲み放題はご相談できます。<br>
         ※ 当日席もご用意しています（当日席はご予約できません。直接ご来店ください）
       </div>
-      <p style="margin-top:16px;text-align:center"><a class="btn btn-red" href="tel:0663417061">電話で予約する 06-6341-7061</a></p>
+      <p style="margin-top:16px;text-align:center"><a class="btn btn-red" href="tel:0663417061" data-reserve>電話で予約する 06-6341-7061</a></p>
     </div>
   </section>
   <section id="grand-menu">
@@ -592,7 +592,7 @@ section{padding:72px 0}
 </main>
 
 <div class="sticky-call">
-  <a class="btn btn-red" href="tel:0663417061">☎ 電話で予約する</a>
+  <a class="btn btn-red" href="tel:0663417061" data-reserve>☎ 電話で予約する</a>
   <a class="btn btn-white" style="border:1px solid var(--line);box-shadow:var(--shadow)" href="#course">コース</a>
   <a class="btn btn-white" style="border:1px solid var(--line);box-shadow:var(--shadow)" href="#grand-menu">メニュー</a>
 </div>
@@ -782,6 +782,29 @@ section{padding:72px 0}
     });
     p.appendChild(list); panels.appendChild(p);
   });
+})();
+</script>
+
+<div id="reserveModal" style="display:none;position:fixed;inset:0;z-index:200;background:rgba(20,12,8,.55);align-items:flex-end;justify-content:center" role="dialog" aria-modal="true" aria-label="予約方法の選択">
+  <div style="background:#fff;width:100%;max-width:480px;border-radius:18px 18px 0 0;padding:22px 20px 26px;box-shadow:0 -6px 30px rgba(0,0,0,.25)">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <strong style="font-size:17px">ご予約はこちら</strong>
+      <button type="button" id="reserveClose" aria-label="閉じる" style="border:none;background:none;font-size:24px;cursor:pointer;line-height:1">×</button>
+    </div>
+    <a href="tel:0663417061" style="display:block;text-align:center;background:var(--red);color:#fff;font-weight:900;border-radius:12px;padding:15px 10px;margin-top:12px;text-decoration:none">☎ 電話で予約する（06-6341-7061）</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSetwDUGBpEJMikkjfr3GDg97OGqTTTjXl56GEdpU9V2s-NVnw/viewform" target="_blank" rel="noopener" style="display:block;text-align:center;background:#fff;color:var(--ink);font-weight:900;border:2px solid var(--line);border-radius:12px;padding:15px 10px;margin-top:10px;text-decoration:none">フォームで予約する</a>
+    <p style="font-size:12px;color:var(--ink-2);margin:12px 0 0;text-align:center">フォームの場合は、店舗で確認後に確定メールをお送りします。15名様以上の貸切はお電話でご相談ください。</p>
+  </div>
+</div>
+<script>
+(function(){
+  var m=document.getElementById('reserveModal');
+  function open(e){e.preventDefault();m.style.display='flex';}
+  function close(){m.style.display='none';}
+  var bs=document.querySelectorAll('[data-reserve]');
+  for(var i=0;i<bs.length;i++){bs[i].addEventListener('click',open);}
+  document.getElementById('reserveClose').addEventListener('click',close);
+  m.addEventListener('click',function(e){if(e.target===m)close();});
 })();
 </script>
 </body>
